@@ -38,7 +38,7 @@ void loop() {
   tft.setCursor(102, 24);
   tft.print(F("TOP"));
   tft.setCursor(102, 162);
-  tft.print(F("BUN"));
+  tft.print(F("BOT"));
   drawCentered('3', 10, 59, ST77XX_WHITE);
   delay(5000);
 }
