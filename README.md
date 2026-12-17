@@ -154,3 +154,9 @@ Test the project on a workbench using USB first. Use a suitable protected automo
 The project was developed for the tested Nano/ST7789 combination. The generator's export and animation logic were tested with simulated display calls; not all models, power supplies, or installations have been physically tested. The preview is illustrative.
 
 This is an unofficial hobby project and is not affiliated with or endorsed by Audi. The Audi name and logos belong to their respective rights holders. No separate license has been granted for the third-party logos.
+
+## Acknowledgements
+
+A special thank you to **upir** for inspiring this project. His video [I found PERFECT display](https://www.youtube.com/watch?v=pbqgrv5YSf0) introduced the idea of using a round LCD display with an Arduino for a custom gear knob. That inspiration led to the Audi-themed design, startup animations, and configurable gear pattern generator in this project.
+
+Thank you for sharing your creativity and knowledge with the DIY community!
